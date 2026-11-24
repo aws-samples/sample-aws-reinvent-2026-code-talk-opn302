@@ -1,0 +1,16 @@
+[project]
+name = "opn302-codegen"
+version = "0.1.0"
+description = "Generate a Python client from a Smithy model"
+requires-python = ">=3.12"
+dependencies = ["weather"]
+
+[dependency-groups]
+dev = ["ty"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+# The client that `smithy build` generates from model/weather.smithy.
+weather = { path = "build/smithy/client/python-client-codegen", editable = true }

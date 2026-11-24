@@ -1,11 +1,34 @@
-## My Project
+# Rethinking the AWS SDK for Python: Async, streaming, and more
 
-TODO: Fill this README out!
+Code examples from OPN302, an AWS re:Invent 2026 code talk about the AWS SDK for
+Python v4.
 
-Be sure to:
+> [!IMPORTANT]
+> These examples use a developer preview release of the AWS SDK for Python v4
+> (version 0.13.1). Don't use preview releases for production workloads. This is
+> sample code for non-production use.
 
-* Change the title in this README
-* Edit your repository description on GitHub
+| # | Demo | What it shows |
+|---|------|---------------|
+| 1 | [`1-sync-async`](1-sync-async/) | Sync and async clients, with Amazon S3 calls run sequentially and concurrently |
+| 2 | [`2-typing`](2-typing/) | Static type checking catches bad inputs/outputs that Boto3 lets through |
+| 3 | [`3-modularity`](3-modularity/) | Per-service packages that install only what each service needs |
+| 4 | [`4-streaming`](4-streaming/) | Bidirectional event streaming with Amazon Transcribe Streaming |
+| 5 | [`5-codegen`](5-codegen/) | Generate a Python client for your own service from a Smithy model |
+
+## Prerequisites
+
+- [uv](https://docs.astral.sh/uv/getting-started/installation/)
+- Python 3.12 or later
+- AWS credentials. For setup options, see
+  [Authenticating with AWS](https://docs.aws.amazon.com/sdk-for-python/v4/guide/getting-started-authentication.html)
+  in the AWS SDK for Python v4 developer guide. Demos 2, 3, and 5 don't need
+  credentials.
+- The demos use the `us-west-2` AWS Region. To use another Region, change it in
+  each demo.
+
+Each demo is self-contained with its own virtual environment. See the README in
+each directory for setup and run commands.
 
 ## Security
 
@@ -13,5 +36,4 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 
 ## License
 
-This library is licensed under the MIT-0 License. See the LICENSE file.
-
+This sample code is licensed under the MIT-0 License. See the [LICENSE](LICENSE) file.
