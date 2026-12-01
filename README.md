@@ -15,6 +15,7 @@ Python v4.
 | 3 | [`3-modularity`](3-modularity/) | Per-service packages that install only what each service needs |
 | 4 | [`4-streaming`](4-streaming/) | Bidirectional event streaming with Amazon Transcribe Streaming |
 | 5 | [`5-codegen`](5-codegen/) | Generate a Python client for your own service from a Smithy model |
+| 6 | [`6-bedrock-chat`](6-bedrock-chat/) | A terminal chat app that streams Claude's replies from Amazon Bedrock |
 
 ## Prerequisites
 
