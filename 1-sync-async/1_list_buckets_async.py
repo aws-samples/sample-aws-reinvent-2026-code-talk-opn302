@@ -4,10 +4,11 @@
 """Same call as 0_list_buckets_sync.py, made with the asynchronous client."""
 
 import asyncio
+import os
 
 from aws_sdk_s3 import AsyncS3Client, AsyncS3Config
 
-REGION = "us-west-2"
+REGION = os.environ.get("AWS_REGION", "us-west-2")
 
 
 async def main() -> None:

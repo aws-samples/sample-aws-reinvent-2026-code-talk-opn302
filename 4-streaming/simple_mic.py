@@ -15,6 +15,7 @@ stream, so both directions run at the same time.
 """
 
 import asyncio
+import os
 import sys
 from collections.abc import AsyncIterator
 from typing import Any
@@ -37,7 +38,7 @@ from smithy_core.aio.interfaces.eventstream import (
 )
 from smithy_http.aio.crt import AWSCRTHTTPClient
 
-REGION = "us-west-2"
+REGION = os.environ.get("AWS_REGION", "us-west-2")
 SAMPLE_RATE = 16000
 
 

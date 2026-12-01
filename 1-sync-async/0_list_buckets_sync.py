@@ -3,9 +3,11 @@
 
 """List your Amazon S3 buckets with the new SDK's synchronous client."""
 
+import os
+
 from aws_sdk_s3 import S3Client, S3Config
 
-REGION = "us-west-2"
+REGION = os.environ.get("AWS_REGION", "us-west-2")
 
 config = S3Config.resolve(region=REGION)
 with S3Client(config=config) as s3:

@@ -13,7 +13,7 @@ import time
 from aws_sdk_s3 import AsyncS3Client, AsyncS3Config
 from smithy_core.exceptions import SmithyError
 
-REGION = "us-west-2"
+REGION = os.environ.get("AWS_REGION", "us-west-2")
 # Set S3_BUCKET to a bucket you own.
 BUCKET = os.environ.get("S3_BUCKET", "amzn-s3-demo-bucket")
 COUNT = 10

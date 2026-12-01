@@ -17,8 +17,8 @@ show the following:
   [Authenticating with AWS](https://docs.aws.amazon.com/sdk-for-python/v4/guide/getting-started-authentication.html)
   in the AWS SDK for Python v4 developer guide.
 - An Amazon S3 bucket that you own.
-  - The examples use the `us-west-2` AWS Region. To use another Region, change
-    `REGION` in each example.
+  - The examples use the `us-west-2` AWS Region. To use another Region, set
+    `AWS_REGION`, for example `export AWS_REGION=us-east-1`.
   - The upload examples write small text files under the `opn302-demo/` prefix.
 
 ## Setup

@@ -15,8 +15,8 @@ Event stream operations are available only on the async client.
   [Authenticating with AWS](https://docs.aws.amazon.com/sdk-for-python/v4/guide/getting-started-authentication.html)
   in the AWS SDK for Python v4 developer guide.
 - A working microphone
-- The example uses the `us-west-2` AWS Region. To use another Region, change
-  `REGION` in `simple_mic.py`.
+- The example uses the `us-west-2` AWS Region. To use another Region, set
+  `AWS_REGION`, for example `export AWS_REGION=us-east-1`.
 
 ## Setup
 

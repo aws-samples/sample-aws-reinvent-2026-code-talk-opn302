@@ -24,8 +24,8 @@ Python v4.
   [Authenticating with AWS](https://docs.aws.amazon.com/sdk-for-python/v4/guide/getting-started-authentication.html)
   in the AWS SDK for Python v4 developer guide. Demos 2, 3, and 5 don't need
   credentials.
-- The demos use the `us-west-2` AWS Region. To use another Region, change it in
-  each demo.
+- The demos use the `us-west-2` AWS Region. To use another Region, set
+  `AWS_REGION`, for example `export AWS_REGION=us-east-1`.
 
 Each demo is self-contained with its own virtual environment. See the README in
 each directory for setup and run commands.
