@@ -1,0 +1,11 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Local script parameters, such as S3_BUCKET
+.env
+.envrc
+
+# OS
+.DS_Store
